@@ -1,8 +1,10 @@
 name = input("Enter Student Name: ")
 age = int(input("Enter Age: "))
 course = input("Enter Course: ")
+marks = int(input("Enter your marks: "))
 
 print("\n--- Student Details ---")
 print("Name   :", name)
 print("Age    :", age)
 print("Course :", course)
+print("Marks :", marks)
